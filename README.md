@@ -10,7 +10,7 @@
   <a href="http://lattes.cnpq.br/5932117211446307"><img src="https://img.shields.io/badge/Lattes-5932117211446307-0b5394?style=flat-square" alt="Lattes"></a>
   <a href="https://orcid.org/0000-0002-4031-7913"><img src="https://img.shields.io/badge/ORCID-0000--0002--4031--7913-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://scholar.google.com/citations?hl=en&user=JffD-5oAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-perfil-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="mailto:everson.mattos@inpe.br"><img src="https://img.shields.io/badge/e--mail-everson.mattos%40inpe.br-555?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:everson.mattos@inpe.br"><img src="https://img.shields.io/badge/e--mail-everson.mattos%40acad.ufsm.br-555?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
 ---
