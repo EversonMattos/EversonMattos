@@ -23,6 +23,17 @@ Trabalho com **projeto, modelagem e controle de conversores estáticos**, com fo
 meta-heurísticas** (PSO, GA, GWO) e **subsistemas de energia para satélites** (EPS/PCDU de CubeSats
 e propulsão elétrica).
 
+### Hi there 👋
+
+I'm an Electrical Engineer (UFSC) holding a Master's and Ph.D. in Electrical Engineering from UFSM. My research and repositories focus on **power electronics** and **control systems**.
+
+**🔬 Core Areas:**
+- **Power Converters:** Design, modeling, and control
+- **Robust Control:** LMIs, state-feedback controllers, and state observers
+- **Optimization:** Automated controller tuning using metaheuristics (PSO, GA, GWO)
+- **Aerospace Power:** CubeSat EPS/PCDU and electric propulsion subsystems
+
+
 Antes do INPE, atuei em P&D de telecomunicações na Intelbras (centrais telefônicas, EMC,
 circuitos analógicos e digitais) e em segurança da informação no GSI/Presidência da República.
 
@@ -34,6 +45,16 @@ circuitos analógicos e digitais) e em segurança da informação no GSI/Presid�
 - **Conversores CC-CC de três portas (TPC)** para energia renovável e aplicações aeroespaciais
 - **Sistemas de energia de pequenos satélites** e conversores de alta tensão para propulsão elétrica (plasma pulsado)
 
+### Research Interests
+
+- **Robust and optimal control of power converters:** LMIs, LQR, optimized PID/PR controllers, and MPC
+- **Automated tuning via metaheuristics:** PSO, genetic algorithms (GA), and GWO, with hardware-in-the-loop (HIL) validation
+- **Robust state observers and optimal filtering:** Kalman filtering in power electronics and remote sensing data
+- **Three-port DC-DC converters (TPC)** for renewable energy and aerospace applications
+- **Small satellite power systems** and high-voltage converters for electric propulsion (pulsed plasma thrusters)
+
+
+
 ### Projetos em andamento
 
 | Projeto | Papel |
@@ -41,6 +62,17 @@ circuitos analógicos e digitais) e em segurança da informação no GSI/Presid�
 | Desenvolvimento e controle de conversores CC-CC integrados de três portas para sistemas de energia renovável (FAPERGS) | Coordenador |
 | Análise e projeto de controladores e observadores para conversores conectados à rede por meio de LMIs (UFSM) | Pesquisador |
 | Sistemas de conversão para integração de fontes renováveis à rede elétrica (INCT-GD) | Pesquisador |
+
+### Ongoing Projects
+
+| Project | Role |
+|---|---|
+| Development and control of integrated three-port DC-DC converters for renewable energy systems (FAPERGS) | Principal Investigator |
+| Analysis and design of controllers and observers for grid-connected converters via LMIs (UFSM) | Researcher |
+| Conversion systems for integrating renewable sources into the power grid (INCT-GD) | Researcher |
+
+
+
 
 ### Publicações selecionadas
 
@@ -54,7 +86,23 @@ circuitos analógicos e digitais) e em segurança da informação no GSI/Presid�
 <sub>26 artigos em periódicos · 44 trabalhos em anais · 2 livros · 1 programa de computador registrado no INPI.
 Lista completa no <a href="http://lattes.cnpq.br/5932117211446307">Lattes</a> e no <a href="https://scholar.google.com/citations?hl=en&user=JffD-5oAAAAJ">Google Scholar</a>.</sub>
 
-🏆 *Best Paper Award* — 15th Seminar on Power Electronics and Control (SEPOC 2023)
+🏆 *Best Paper Award* — 15th Seminar on Power Electronics and Control (SEPOC 2023 e 2024)
+
+### Selected Publications
+
+- G. V. Hollweg, R. Viaro, **E. Mattos** *et al.* — *Switched Model Predictive Control With Enhanced Performance and Robust Stability.* **IEEE Trans. Industrial Electronics**, 2026.
+- G. V. Hollweg, R. U. M. Viaro, **E. Mattos** *et al.* — *Progressively improved LMIs for achieving high-performance robust control of DC-DC converters with low-cost microcontrollers.* **Control Engineering Practice**, 2025.
+- **E. Mattos**, L. C. Borin, C. R. D. Osório, G. G. Koch, R. C. L. F. Oliveira, V. F. Montagner — *Robust Optimized Current Controller Based on a Two-Step Procedure for Grid-Connected Converters.* **IEEE Trans. Industry Applications**, 2022.
+- G. V. Hollweg, P. J. D. O. Evald, **E. Mattos** *et al.* — *Self-tuning methodology for adaptive controllers based on genetic algorithms applied for grid-tied power converters.* **Control Engineering Practice**, 2023.
+- **E. Mattos**, A. M. S. S. Andrade, G. V. Hollweg, M. L. S. Martins, J. R. Pinheiro — *Analysis and design of a stacked power subsystem on a picosatellite.* **IEEE Aerospace and Electronic Systems Magazine**, 2018.
+- A. M. S. S. Andrade, **E. Mattos**, L. Schuch, H. L. Hey, M. L. S. Martins — *Synthesis and Comparative Analysis of Very High Step-Up DC-DC Converters Adopting Coupled-Inductor and Voltage Multiplier Cells.* **IEEE Trans. Power Electronics**, 2018.
+
+<sub>26 journal articles · 44 conference papers · 2 books · 1 registered software (INPI).  
+Full list on <a href="http://lattes.cnpq.br/5932117211446307">Lattes</a> and <a href="https://scholar.google.com/citations?hl=en&user=JffD-5oAAAAJ">Google Scholar</a>.</sub>
+
+🏆 *Best Paper Award* — 15th Seminar on Power Electronics and Control (SEPOC 2023 & 2024)
+
+
 
 ### Ensino
 
@@ -64,10 +112,25 @@ Pós-graduação em Engenharia e Tecnologia Espaciais (PGETE/INPE):
 Cursos ministrados: *Introdução ao Projeto de PCDU/EPS* (2025) · *Tópicos de Matemática Básica* (2026) ·
 *Controle Digital Aplicado com ATmega* (2017)
 
+### Teaching
+
+Graduate Program in Space Engineering and Technology (PGETE/INPE):
+**EPS Modeling and Control** · **Mathematics I** · **Robust Control Applied to PCDU**
+
+Short courses taught: *Introduction to PCDU/EPS Design* (2025) · *Topics in Basic Mathematics* (2026) · *Applied Digital Control with ATmega* (2017)
+
+
 ### Software
 
 - **Filtragem e Derivação em Dados de Reflectância**: programa registrado no INPI (BR512020002884-5, 2020)
 - **IDEAS – Vegetation Image Analysis** (2018)
+
+### Software
+
+- **Filtering and Differentiation of Reflectance Data**: software registered at INPI (BR512020002884-5, 2020)
+- **IDEAS – Vegetation Image Analysis** (2018)
+
+
 
 ### Ferramentas
 
